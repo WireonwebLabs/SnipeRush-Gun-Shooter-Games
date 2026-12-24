@@ -8,26 +8,25 @@
 
 <p align="center"><img src="https://img.shields.io/badge/Android-APK-brightgreen?style=flat-square" alt="Android APK" /> <img src="https://img.shields.io/github/v/release/WireonwebLabs/SnipeRush-Gun-Shooter-Games?style=flat-square&amp;label=version" alt="Latest version" /> <img src="https://img.shields.io/github/downloads/WireonwebLabs/SnipeRush-Gun-Shooter-Games/total?style=flat-square" alt="Downloads" /></p>
 
-**SnipeRush** — Fast-paced sniper battles. Master your aim. One shot, one rush.
+**SnipeRush** — Batallas de francotiradores de ritmo rápido. Domina tu puntería. Un disparo, una carrera.
 
-[**⬇ Download SnipeRush APK**](https://github.com/WireonwebLabs/SnipeRush-Gun-Shooter-Games/releases/download/v15/SniperRush-v15.apk) · [Todas las versiones](https://github.com/WireonwebLabs/SnipeRush-Gun-Shooter-Games/releases) · [Sitio web](https://wireonweblabs.netlify.app/app/sniperush)
+[**⬇ Descargar SnipeRush APK**](https://github.com/WireonwebLabs/SnipeRush-Gun-Shooter-Games/releases/download/v15/SniperRush-v15.apk) · [Todas las versiones](https://github.com/WireonwebLabs/SnipeRush-Gun-Shooter-Games/releases) · [Sitio web](https://wireonweblabs.netlify.app/app/sniperush)
 
 <p align="center">
   <img src="assets/banner.webp" width="100%" alt="SnipeRush banner" />
-  <img src="assets/screenshot-1.png" width="230" alt="SnipeRush screenshot 1" />
-  <img src="assets/screenshot-2.png" width="230" alt="SnipeRush screenshot 2" />
+  <img src="assets/screenshot-1.webp" width="230" alt="SnipeRush screenshot 1" />
+  <img src="assets/screenshot-2.webp" width="230" alt="SnipeRush screenshot 2" />
   <img src="assets/screenshot-3.png" width="230" alt="SnipeRush screenshot 3" />
-  <img src="assets/screenshot-4.png" width="230" alt="SnipeRush screenshot 4" />
+  <img src="assets/screenshot-4.webp" width="230" alt="SnipeRush screenshot 4" />
 </p>
 
 ## Características
 
-- **Key Features:** Rapid Gameplay: Experience quick matches specifically tailored for short, casual gaming sessions.
-- **Precision Sniping Mechanics:** Navigate tactical mechanics featuring responsive scope views and realistic ballistics tracking.
-- **Multiple Game Modes:** Test your skills across Classic Sniper, Time Rush, Multiplayer Duels, and more.
-- **Vibrant Visual Effects:** Enjoy striking neon explosions, slow-motion impact views, and satisfying hit animations.
-- **Global Leaderboards:** Compete with players worldwide, climb the ranking ladders, and unlock new weapons and visual skins.
-- **Customizable Loadouts:** Upgrade your scopes, projectiles, and character profiles as you progress through milestones.
+- **Mecánica de francotirador de precisión:** Navegue por mecánicas tácticas que ofrecen vistas de alcance receptivas y seguimiento balístico realista.
+- **Múltiples modos de juego:** Pon a prueba tus habilidades en Classic Sniper, Time Rush, Duelos multijugador y más.
+- **Efectos visuales vibrantes:** Disfrute de sorprendentes explosiones de neón, vistas de impacto en cámara lenta y satisfactorias animaciones de éxito.
+- **Tablas de clasificación globales:** Compite con jugadores de todo el mundo, sube en la clasificación y desbloquea nuevas armas y diseños visuales.
+- **Equipamientos personalizables:** Mejora tus miras, proyectiles y perfiles de personajes a medida que avanzas en los hitos.
 
 ## Cómo instalar
 
@@ -40,4 +39,4 @@
 
 Creado por [WireonwebLabs](https://wireonweblabs.netlify.app) · Soporte: wireonweblabs@gmail.com
 
-<sub>Palabras clave: sniperush, casual & sports, android games, retro games, arcade, mobile gaming, apk download</sub>
+<sub>Palabras clave: francotirador, informal y deportivo, juegos de android, juegos retro, arcada, juegos móviles, descargar apk</sub>

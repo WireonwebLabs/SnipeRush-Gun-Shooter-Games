@@ -14,15 +14,14 @@
 
 <p align="center">
   <img src="assets/banner.webp" width="100%" alt="SnipeRush banner" />
-  <img src="assets/screenshot-1.png" width="230" alt="SnipeRush screenshot 1" />
-  <img src="assets/screenshot-2.png" width="230" alt="SnipeRush screenshot 2" />
+  <img src="assets/screenshot-1.webp" width="230" alt="SnipeRush screenshot 1" />
+  <img src="assets/screenshot-2.webp" width="230" alt="SnipeRush screenshot 2" />
   <img src="assets/screenshot-3.png" width="230" alt="SnipeRush screenshot 3" />
-  <img src="assets/screenshot-4.png" width="230" alt="SnipeRush screenshot 4" />
+  <img src="assets/screenshot-4.webp" width="230" alt="SnipeRush screenshot 4" />
 </p>
 
 ## Features
 
-- **Key Features:** Rapid Gameplay: Experience quick matches specifically tailored for short, casual gaming sessions.
 - **Precision Sniping Mechanics:** Navigate tactical mechanics featuring responsive scope views and realistic ballistics tracking.
 - **Multiple Game Modes:** Test your skills across Classic Sniper, Time Rush, Multiplayer Duels, and more.
 - **Vibrant Visual Effects:** Enjoy striking neon explosions, slow-motion impact views, and satisfying hit animations.
